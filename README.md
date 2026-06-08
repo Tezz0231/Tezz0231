@@ -8,25 +8,30 @@ I'm passionate about building intelligent systems, analyzing data-driven insight
 
 ## 🚀 Featured Projects
 
-### 🤖 [tejboddu](https://tezz0231.github.io/tejboddu/) - AI/ML Portfolio
+### 🤖 AI/ML Portfolio - tejboddu
 A comprehensive showcase of my AI and machine learning projects with interactive demonstrations.
 - **Tech Stack:** TypeScript, React, Deep Learning Models
 - **Focus:** Computer Vision, Neural Networks, Model Explainability
+- **🔗 Live Demo:** [https://tezz0231.github.io/tejboddu/](https://tezz0231.github.io/tejboddu/)
 
-### 🫁 [Pneumonet](https://github.com/Tezz0231/Pneumonet-)
-Deep learning application for pneumonia detection using medical imaging.
-- **Tech Stack:** Python, PyTorch, Convolutional Neural Networks
-- **Features:** Image Classification, Model Training & Evaluation
+### 🫁 PneumoNet AI - Medical Pneumonia Detection
+Deep learning application for pneumonia detection using chest X-ray images with 94.2% accuracy and Grad-CAM explainability.
+- **Tech Stack:** Python, PyTorch, Flask, React, Google Cloud Run
+- **Features:** 94.2% Accuracy, Real-time Detection, Explainable AI, Production Ready
+- **🌐 Live Demo:** [https://pneumonet.me](https://pneumonet.me)
+- **📖 GitHub:** [github.com/Tezz0231/Pneumonet-](https://github.com/Tezz0231/Pneumonet-)
 
-### 🗳️ [e-voting-system](https://github.com/Tezz0231/e-voting-system)
-Blockchain-based secure voting system with smart contracts.
-- **Tech Stack:** Solidity, Smart Contracts, Ethereum
-- **Features:** Secure transactions, Immutable record keeping
+### 🗳️ E-Voting System - Blockchain Voting Platform
+Blockchain-based secure voting system using Ethereum smart contracts for transparent, tamper-proof elections.
+- **Tech Stack:** Solidity, Ethereum, React, Smart Contracts, Web3.js
+- **Features:** Secure transactions, Immutable records, Aadhar authentication, Real-time results
+- **📖 GitHub:** [github.com/Tezz0231/e-voting-system](https://github.com/Tezz0231/e-voting-system)
 
-### 📍 [loc8r](https://github.com/Tezz0231/loc8r)
-Location-based application for discovering and sharing local venues.
-- **Tech Stack:** JavaScript, Node.js, MongoDB
-- **Features:** Geolocation services, RESTful APIs
+### 📍 loc8r - Location Discovery Platform
+Location-based application for discovering and sharing local venues with geolocation services and user reviews.
+- **Tech Stack:** JavaScript, Node.js, Express.js, MongoDB
+- **Features:** Geolocation services, RESTful APIs, Ratings & Reviews, Interactive maps
+- **📖 GitHub:** [github.com/Tezz0231/loc8r](https://github.com/Tezz0231/loc8r)
 
 ---
 
